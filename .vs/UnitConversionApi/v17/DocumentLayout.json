@@ -1,0 +1,171 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mulan\\source\\repos\\UnitConversionApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{672D791C-C66B-477A-B655-6F1C4B19BE34}|UnitConversionApi\\UnitConversionApi.csproj|c:\\users\\mulan\\source\\repos\\unitconversionapi\\unitconversionapi\\service_interface\\conversionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{672D791C-C66B-477A-B655-6F1C4B19BE34}|UnitConversionApi\\UnitConversionApi.csproj|solutionrelative:unitconversionapi\\service_interface\\conversionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672D791C-C66B-477A-B655-6F1C4B19BE34}|UnitConversionApi\\UnitConversionApi.csproj|c:\\users\\mulan\\source\\repos\\unitconversionapi\\unitconversionapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{672D791C-C66B-477A-B655-6F1C4B19BE34}|UnitConversionApi\\UnitConversionApi.csproj|solutionrelative:unitconversionapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672D791C-C66B-477A-B655-6F1C4B19BE34}|UnitConversionApi\\UnitConversionApi.csproj|c:\\users\\mulan\\source\\repos\\unitconversionapi\\unitconversionapi\\controllers\\conversioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{672D791C-C66B-477A-B655-6F1C4B19BE34}|UnitConversionApi\\UnitConversionApi.csproj|solutionrelative:unitconversionapi\\controllers\\conversioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672D791C-C66B-477A-B655-6F1C4B19BE34}|UnitConversionApi\\UnitConversionApi.csproj|c:\\users\\mulan\\source\\repos\\unitconversionapi\\unitconversionapi\\custom_exception\\unsupportedunitexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{672D791C-C66B-477A-B655-6F1C4B19BE34}|UnitConversionApi\\UnitConversionApi.csproj|solutionrelative:unitconversionapi\\custom_exception\\unsupportedunitexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672D791C-C66B-477A-B655-6F1C4B19BE34}|UnitConversionApi\\UnitConversionApi.csproj|c:\\users\\mulan\\source\\repos\\unitconversionapi\\unitconversionapi\\service_interface\\iconversionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{672D791C-C66B-477A-B655-6F1C4B19BE34}|UnitConversionApi\\UnitConversionApi.csproj|solutionrelative:unitconversionapi\\service_interface\\iconversionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672D791C-C66B-477A-B655-6F1C4B19BE34}|UnitConversionApi\\UnitConversionApi.csproj|c:\\users\\mulan\\source\\repos\\unitconversionapi\\unitconversionapi\\converter_interface\\weightconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{672D791C-C66B-477A-B655-6F1C4B19BE34}|UnitConversionApi\\UnitConversionApi.csproj|solutionrelative:unitconversionapi\\converter_interface\\weightconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672D791C-C66B-477A-B655-6F1C4B19BE34}|UnitConversionApi\\UnitConversionApi.csproj|c:\\users\\mulan\\source\\repos\\unitconversionapi\\unitconversionapi\\converter_interface\\temperatureconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{672D791C-C66B-477A-B655-6F1C4B19BE34}|UnitConversionApi\\UnitConversionApi.csproj|solutionrelative:unitconversionapi\\converter_interface\\temperatureconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 851,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mulan\\source\\repos\\UnitConversionApi\\UnitConversionApi\\Program.cs",
+              "RelativeDocumentMoniker": "UnitConversionApi\\Program.cs",
+              "ToolTip": "C:\\Users\\mulan\\source\\repos\\UnitConversionApi\\UnitConversionApi\\Program.cs",
+              "RelativeToolTip": "UnitConversionApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T16:09:31.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UnsupportedUnitException.cs",
+              "DocumentMoniker": "C:\\Users\\mulan\\source\\repos\\UnitConversionApi\\UnitConversionApi\\Custom_Exception\\UnsupportedUnitException.cs",
+              "RelativeDocumentMoniker": "UnitConversionApi\\Custom_Exception\\UnsupportedUnitException.cs",
+              "ToolTip": "C:\\Users\\mulan\\source\\repos\\UnitConversionApi\\UnitConversionApi\\Custom_Exception\\UnsupportedUnitException.cs",
+              "RelativeToolTip": "UnitConversionApi\\Custom_Exception\\UnsupportedUnitException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T16:07:54.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConversionService.cs",
+              "DocumentMoniker": "C:\\Users\\mulan\\source\\repos\\UnitConversionApi\\UnitConversionApi\\Service_Interface\\ConversionService.cs",
+              "RelativeDocumentMoniker": "UnitConversionApi\\Service_Interface\\ConversionService.cs",
+              "ToolTip": "C:\\Users\\mulan\\source\\repos\\UnitConversionApi\\UnitConversionApi\\Service_Interface\\ConversionService.cs",
+              "RelativeToolTip": "UnitConversionApi\\Service_Interface\\ConversionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T16:06:54.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IConversionService.cs",
+              "DocumentMoniker": "C:\\Users\\mulan\\source\\repos\\UnitConversionApi\\UnitConversionApi\\Service_Interface\\IConversionService.cs",
+              "RelativeDocumentMoniker": "UnitConversionApi\\Service_Interface\\IConversionService.cs",
+              "ToolTip": "C:\\Users\\mulan\\source\\repos\\UnitConversionApi\\UnitConversionApi\\Service_Interface\\IConversionService.cs",
+              "RelativeToolTip": "UnitConversionApi\\Service_Interface\\IConversionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T16:06:19.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TemperatureConverter.cs",
+              "DocumentMoniker": "C:\\Users\\mulan\\source\\repos\\UnitConversionApi\\UnitConversionApi\\Converter_Interface\\TemperatureConverter.cs",
+              "RelativeDocumentMoniker": "UnitConversionApi\\Converter_Interface\\TemperatureConverter.cs",
+              "ToolTip": "C:\\Users\\mulan\\source\\repos\\UnitConversionApi\\UnitConversionApi\\Converter_Interface\\TemperatureConverter.cs",
+              "RelativeToolTip": "UnitConversionApi\\Converter_Interface\\TemperatureConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T16:02:29.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeightConverter.cs",
+              "DocumentMoniker": "C:\\Users\\mulan\\source\\repos\\UnitConversionApi\\UnitConversionApi\\Converter_Interface\\WeightConverter.cs",
+              "RelativeDocumentMoniker": "UnitConversionApi\\Converter_Interface\\WeightConverter.cs",
+              "ToolTip": "C:\\Users\\mulan\\source\\repos\\UnitConversionApi\\UnitConversionApi\\Converter_Interface\\WeightConverter.cs",
+              "RelativeToolTip": "UnitConversionApi\\Converter_Interface\\WeightConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T16:01:34.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConversionController.cs",
+              "DocumentMoniker": "C:\\Users\\mulan\\source\\repos\\UnitConversionApi\\UnitConversionApi\\Controllers\\ConversionController.cs",
+              "RelativeDocumentMoniker": "UnitConversionApi\\Controllers\\ConversionController.cs",
+              "ToolTip": "C:\\Users\\mulan\\source\\repos\\UnitConversionApi\\UnitConversionApi\\Controllers\\ConversionController.cs",
+              "RelativeToolTip": "UnitConversionApi\\Controllers\\ConversionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T15:59:09.679Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 42,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

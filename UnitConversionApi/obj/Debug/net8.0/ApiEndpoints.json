@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "UnitConversionApi.Controllers.ConversionController",
+    "Method": "Convert",
+    "RelativePath": "api/Conversion",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "UnitConversionApi.Models.ConversionRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "UnitConversionApi.Models.ConversionResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
